@@ -1,0 +1,55 @@
+name: kids_learning_app
+description: A colorful learning app for kids
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  flutter_colorpicker: ^1.0.3
+  shared_preferences: ^2.2.2
+  audioplayers: ^5.2.1
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    # Character images
+    - assets/images/characters/bunny.png
+    - assets/images/characters/duck.png
+    - assets/images/characters/tweety.png
+    - assets/images/characters/panda.png
+    - assets/images/characters/fox.png
+    
+    # Backgrounds
+    - assets/images/backgrounds/home_bg.png
+    - assets/images/backgrounds/coloring_bg.png
+    - assets/images/backgrounds/tracing_bg.png
+    - assets/images/backgrounds/learning_bg.png
+    
+    # Icons
+    - assets/images/icons/coloring_icon.png
+    - assets/images/icons/tracing_icon.png
+    - assets/images/icons/learning_icon.png
+    - assets/images/icons/songs_icon.png
+    
+    # Stickers
+    - assets/images/stickers/star.png
+    - assets/images/stickers/heart.png
+    - assets/images/stickers/rainbow.png
+    - assets/images/stickers/flower.png
+    
+    # Fonts (if you have them)
+    - assets/fonts/Comic_neue.ttf
+    - assets/fonts/Fredoka.ttf
+  
